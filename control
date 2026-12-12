@@ -1,0 +1,9 @@
+Package: com.ps.amberflipswitch
+Name: Amber Flipswitch
+Depends: firmware (>= 7.0), firmware (<< 11.0), gsc.camera-flash, com.a3tweaks.flipswitch, com.ps.amber (>= 1.4.0)
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Flipswitch toggle for Amber.
+Author: PoomSmart
+Maintainer: PoomSmart
+Section: Tweaks
